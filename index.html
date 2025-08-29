@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Polygamy Relationships</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+
+        h1 {
+            margin-bottom: 30px;
+            text-align: center;
+            font-size: 2.5rem;
+            text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            width: 100%;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 20px;
+            transition: transform 0.3s ease;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            filter: grayscale(50%);
+            transition: all 2s infinite ease;
+        }
+
+        .card:hover img {
+            filter: hue-rotate(360deg) saturate(150%) brightness(110%);
+            box-shadow: 0 0 20px rgba(255, 255, 255, 0.7);
+        }
+
+        .card h2 {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+            color: #fff;
+        }
+
+        .card p {
+            line-height: 1.6;
+            opacity: 0.9;
+        }
+
+        @keyframes glow {
+            0% { filter: grayscale(50%) brightness(100%); }
+            25% { filter: hue-rotate(90deg) saturate(130%) brightness(110%); }
+            50% { filter: hue-rotate(180deg) saturate(160%) brightness(120%); }
+            75% { filter: hue-rotate(270deg) saturate(140%) brightness(115%); }
+            100% { filter: grayscale(50%) brightness(100%); }
+        }
+
+        .card img {
+            animation: glow 4s infinite ease-in-out;
+        }
+
+        .voice-indicator {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            width: 12px;
+            height: 12px;
+            background: #00ff00;
+            border-radius: 50%;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .card.speaking .voice-indicator {
+            opacity: 1;
+            animation: pulse 1s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+        }
+
+        footer {
+            margin-top: auto;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9rem;
+            opacity: 0.7;
+        }
+    </style>
+</head>
+<body>
+    <h1>Polygamy Relationships Explained</h1>
+    
+    <div class="container">
+        <!-- Card 1 -->
+        <div class="card" data-text="Polygamy refers to having multiple spouses simultaneously. It's practiced legally in some cultures but illegal in most Western countries.">
+            <div class="voice-indicator"></div>
+            <img src="https://picsum.photos/seed/polygamy1/400/200.jpg" alt="Polygamy Family">
+            <h2>Polygamy Basics</h2>
+            <p>Understanding what polygamy truly means and its cultural contexts.</p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card" data-text="Concubinage historically referred to a recognized relationship between a man and a woman who were not married, often with legal status. Modern interpretations vary by jurisdiction.">
+            <div class="voice-indicator"></div>
+            <img src="https://picsum.photos/seed/concubinage/400/200.jpg" alt="Concubine Relationship">
+            <h2>Concubinage vs Adultery</h2>
+            <p>Differences between historical concubinage and modern adultery cases.</p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="card" data-text="Green flags in relationships include mutual respect, open communication, shared values, emotional intelligence, and healthy conflict resolution skills. These are positive indicators of a sustainable partnership.">
+            <div class="voice-indicator"></div>
+            <img src="https://picsum.photos/seed/greenflags/400/200.jpg" alt="Healthy Relationship Signs">
+            <h2>Relationship Green Flags</h2>
+            <p>Positive signs that indicate healthy, sustainable partnerships.</p>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="card" data-text="Adultery involves sexual relations between a married person and someone who is not their spouse. It's grounds for divorce in many jurisdictions and carries significant social stigma.">
+            <div class="voice-indicator"></div>
+            <img src="https://picsum.photos/seed/adultery/400/200.jpg" alt="Adultery Concept">
+            <h2>Understanding Adultery</h2>
+            <p>The legal and social implications of infidelity in marriages.</p>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="card" data-text="Monogamy is the practice of having only one spouse at a time. It's the standard marital structure in most contemporary societies, though rates of infidelity challenge this ideal.">
+            <div class="voice-indicator"></div>
+            <img src="https://picsum.photos/seed/monogamy/400/200.jpg" alt="Monogamous Couple">
+            <h2>Monogamy Explained</h2>
+            <p>The traditional single-spouse relationship model and its evolution.</p>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="card" data-text="Bigamy occurs when someone marries a second person while still legally married to the first. It's illegal in virtually all countries and distinct from polygamy, which typically involves simultaneous marriages with consent of all parties.">
+            <div class="voice-indicator"></div>
+            <img src="https://picsum.photos/seed/bigamy/400/200.jpg" alt="Bigamy Illegal">
+            <h2>Bigamy vs Polygamy</h2>
+            <p>Legal distinctions between these two forms of multiple marriages.</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>Click any card or text to hear AI voice explanations • All images animate with hue/saturation effects</p>
+    </footer>
+
+    <script>
+        // Initialize speech synthesis
+        const synth = window.speechSynthesis;
+
+        // Get all cards
+        const cards = document.querySelectorAll('.card');
+
+        // Add click listeners to all cards
+        cards.forEach(card => {
+            card.addEventListener('click', () => {
+                const textToSpeak = card.getAttribute('data-text');
+                
+                // Cancel any ongoing speech
+                synth.cancel();
+                
+                // Create new speech utterance
+                const utterance = new SpeechSynthesisUtterance(textToSpeak);
+                
+                // Configure voice properties
+                utterance.rate = 0.9; // Slightly slower for better understanding
+                utterance.pitch = 1.1; // Slightly higher pitch
+                
+                // Find a suitable voice (prefer female voices)
+                const voices = synth.getVoices();
+                const femaleVoice = voices.find(voice => 
+                    voice.name.includes('Female') || 
+                    voice.name.toLowerCase().includes('female')
+                ) || voices[0];
+                
+                utterance.voice = femaleVoice;
+                
+                // Mark card as speaking
+                card.classList.add('speaking');
+                
+                // Start speaking
+                synth.speak(utterance);
+                
+                // Remove speaking indicator when done
+                utterance.onend = () => {
+                    card.classList.remove('speaking');
+                };
+            });
+        });
+
+        // Load voices after they're ready (some browsers require this)
+        setTimeout(() => {
+            if (synth.getVoices().length === 0) {
+                synth.onvoiceschanged = () => {
+                    console.log("Voices loaded:", synth.getVoices());
+                };
+            }
+        }, 100);
+
+        // Optional: Add keyboard navigation
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+                const focusedCard = document.querySelector('.card:focus');
+                if (focusedCard) {
+                    const cardsArray = Array.from(cards);
+                    const currentIndex = cardsArray.indexOf(focusedCard);
+                    let nextIndex;
+                    
+                    if (e.key === 'ArrowRight') {
+                        nextIndex = (currentIndex + 1) % cards.length;
+                    } else {
+                        nextIndex = (currentIndex - 1 + cards.length) % cards.length;
+                    }
+                    
+                    cards[nextIndex].focus();
+                    cards[nextIndex].click();
+                }
+            }
+        });
+    </script>
+</body>
+</html>
